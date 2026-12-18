@@ -1,0 +1,18 @@
+set(SOURCES_LIST
+    ${CMAKE_CURRENT_SOURCE_DIR}/bhm_protocol.c
+    ${CMAKE_CURRENT_SOURCE_DIR}/bhm_alarm.c
+    ${CMAKE_CURRENT_SOURCE_DIR}/bhm_buzzer.c
+    ${CMAKE_CURRENT_SOURCE_DIR}/bhm_ws2812.c
+    ${CMAKE_CURRENT_SOURCE_DIR}/bhm_gw_ui.c
+    ${CMAKE_CURRENT_SOURCE_DIR}/hal_bsp_ssd1306.c
+    ${CMAKE_CURRENT_SOURCE_DIR}/bhm_node_mgr.c
+    ${CMAKE_CURRENT_SOURCE_DIR}/bhm_gateway.c
+    ${CMAKE_CURRENT_SOURCE_DIR}/bhm_mqtt.c
+    ${CMAKE_CURRENT_SOURCE_DIR}/callbacks.c
+    ${CMAKE_CURRENT_SOURCE_DIR}/wifi/wifi_connect.c
+)
+
+set(HEADER_LIST ${CMAKE_CURRENT_SOURCE_DIR}/wifi)
+
+set(SOURCES "${SOURCES}" ${SOURCES_LIST} PARENT_SCOPE)
+set(PUBLIC_HEADER "${PUBLIC_HEADER}" ${HEADER_LIST} PARENT_SCOPE)

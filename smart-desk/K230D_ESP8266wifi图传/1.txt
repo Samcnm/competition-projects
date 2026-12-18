@@ -1,0 +1,2 @@
+Set-Location 'C:\Users\1\Desktop\图传'
+& 'C:\Users\1\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\python.exe' -u .\remote_monitor.py

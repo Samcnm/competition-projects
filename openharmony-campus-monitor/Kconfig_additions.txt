@@ -1,0 +1,29 @@
+# 追加到 application/samples/Farsight/Kconfig 的两个 config 块。
+# 原文照抄自本机 Kconfig（2026-11-06），不要改动缩进（Kconfig 对缩进敏感）。
+# 没有这两块，menuconfig 里看不到 BHM 样例，也编不出固件。
+
+config SAMPLE_SUPPORT_SLE_BHM_GATEWAY
+    bool
+    prompt "Support SLE_BHM_GATEWAY Sample."
+    default n
+    depends on ENABLE_FARSIGHT_SAMPLE
+    help
+        Building Health Monitor gateway. SLE server accepting up to
+        BHM_MAX_NODES sensor nodes at the same time, each connection keeps its
+        own frame parser, and telemetry is routed per node_id.
+        Note: it registers app_run(), so disable other app_run() samples
+        (for example CONFIG_SAMPLE_SUPPORT_STA_SAMPLE) when enabling this one.
+
+config SAMPLE_SUPPORT_SLE_BHM_NODE
+    bool
+    prompt "Support SLE_BHM_NODE Sample."
+    default n
+    depends on ENABLE_FARSIGHT_SAMPLE
+    help
+        Building Health Monitor sensor node. Scans for the BHM-GW gateway,
+        connects, discovers the report property, then sends a register frame
+        followed by periodic telemetry and heartbeat frames.
+        Set BHM_NODE_ID in bhm_node.h to a unique value per board before
+        flashing multiple nodes.
+        Note: it registers app_run(), so disable other app_run() samples
+        (for example CONFIG_SAMPLE_SUPPORT_SLE_BHM_GATEWAY) when enabling this one.

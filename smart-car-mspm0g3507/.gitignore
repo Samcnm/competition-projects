@@ -1,0 +1,28 @@
+# Keil / embedded build outputs
+**/Objects/
+**/Listings/
+*.o
+*.d
+*.crf
+*.axf
+*.elf
+*.map
+*.dep
+*.htm
+*.log
+*.hex
+*.bin
+
+# Keil user-specific settings
+*.uvoptx
+*.uvguix*
+
+# Temporary and backup files
+*.bak
+*.tmp
+*.orig
+*~
+
+# Operating system files
+Thumbs.db
+.DS_Store

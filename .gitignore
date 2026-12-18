@@ -1,0 +1,52 @@
+# Dependencies & caches
+node_modules/
+oh_modules/
+__pycache__/
+*.pyc
+.hvigor/
+.preview/
+.cxx/
+.idea/
+.claude/
+.arts/
+.codeartsdoer/
+local.properties
+
+# Secrets & local runtime data
+.env
+.env.*
+!.env.example
+smart-desk/smartdeskAPP/backend/data/
+smart-desk/K230D_ESP8266wifi图传/received_images/
+
+# Build outputs (keep openharmony-campus-monitor/build/ scripts)
+smart-desk/smartdeskAPP/**/build/
+**/Objects/
+**/Listings/
+smart-desk/iot_smart_desk_project/I2C/MDK-ARM/stm32_I2C_hal/
+*.o
+*.d
+*.crf
+*.axf
+*.elf
+*.map
+*.dep
+*.lst
+*.htm
+*.hex
+*.bin
+*.hap
+*.log
+*.err
+*.uvoptx
+*.uvguix*
+
+# Temp & OS files
+*.bak
+*.tmp
+*.orig
+*~
+.DS_Store
+Thumbs.db
+smart-desk/smartdeskAPP/entry/src/main/ets/service/IotdaConfig.ets
+smart-desk/iot_smart_desk_project/include/iot_config.h

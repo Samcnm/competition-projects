@@ -1,0 +1,11 @@
+{
+  "src": [
+    "pages/Login",
+    "pages/MainPage",
+    "pages/ControlPage",
+    "pages/SettingsPage",
+    "pages/ReportPage",
+    "pages/WatchModePage",
+    "pages/PomodoroPage"
+  ]
+}
